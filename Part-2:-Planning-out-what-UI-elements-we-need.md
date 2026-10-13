@@ -1,0 +1,113 @@
+USERS:
+
+Navigation Tree:
+- Campsites:
+  - Search/filter for campsites screen
+    - Search bar (01.01.01)
+    - Filter for location, date, and # of guests (01.01.02)
+    - → Search results display screen (01.01.03)
+      - List of results (01.01.04)
+      - Back button 
+      - → Campsite Details screen
+        - Display all the info of the campsite (01.01.05)
+        - Display all the reviews of the campsite
+        - Back button
+        - And a join lottery button (disabled if no lottery, or if you’re already enrolled) (01.01.06)
+        - If the lottery has multiple campsites in it, just tell the user as-such when they enroll.
+        - ASK ABOUT WAITLIST FOR 01.02.01 and 01.02.02
+- Lotteries:
+  - List of lotteries you’re currently in
+    - Display the campsite(s) it’s for
+    - End date for the lottery
+    - If you’ve won a lottery, there will be a ‘reserve’ button on the entry (incase you missed the notification before)
+    - → Reserve Dates Screen (01.04.01)
+      - Firstly, there will be a list of rules & policies, with an “I accept” checkbox, only after checking this will it go to the rest of the content. (02.11.01)
+      - If it was a multi-campsite lottery, there will be a campsite selector, after selecting one, the screen will function identically to a 1-campsite lottery) (01.04.02)
+      - Brief info about the campsite in the header (name)
+      - A view of all the dates, probably displayed in a calendar grid (01.04.01)
+      - Allowed to pick dates (DISCUSS WITH GROUP), I think you should just pick a start date and an end date and it will highlight all the ones in between
+      - A “book dates” button and a “decline reservation” button. After booking dates, a confirmation will be shown, restating your info, and a notification should be sent (01.05.01) (01.05.02)
+- Reservations:
+  - A two-tab top-nav with ‘Active’ and ‘Past’
+  - List of active reservations (01.06.01)
+    - A ‘cancel’ button next to each (01.07.01)
+      - A notification will be sent upon cancellation (01.07.02)
+    - A “view messages” button
+    - → Message view screen
+      - Will just be a chat-thread like UI displaying all of the messages each in their own bubble
+  - List of past reservations (01.06.02)
+    - Just display the campsite data and when your stay was, no actions for this
+    - A ‘rate this campsite’ button, pressing which will open up a modal with a slider from 0 to 5 stars and a save/cancel button (01.13.01)
+- Profile:
+  - Display of your current profile
+  - An edit button
+  - → Edit profile screen (01.07.03)
+    - Inputs for name, email, phone # 
+    - A ‘save’ button or a ‘cancel button’
+    - Will take you back to your new profile automatically after doing the data mutation
+  - A delete profile button (01.08.01)
+    - It will ask ‘are you sure you want to delete’ in a modal, and if you say yes, then it will delete it and log you out.
+  - A ‘view app policy and guidelines’ button that just takes you a page with all the text (01.11.01)
+- Notifications screen (which will be taken to by the notificaions button in the top right of home)
+  - A list of all notifications the user has received, with information associated with them, and a ‘dismiss’ button on each that will remove it from the list.
+  - (01.03.01, 01.03.02, 01.05.02)
+  - An opt-out button, that will keep the notifications shown in the screen, but will stop displaying push notifs or notification bubbles) (01.10.01)
+
+01.09.01 is implied, no explicit UI, and 01.12.01 will use android deep linking to automatically take you to the campsite details page
+
+CAMPSITE OWNER:
+- Campsites Tab
+  - A list of all of your campsite, with brief details. (02.03.01)
+  - Clicking on a campsite will take you to the campsite owner details screen.
+  - → Campsite Owner Details Screen
+    - A display of all of the content in the campsite object (02.01.04)
+    - An Edit button
+      - Edit can likely reuse the same screen as for add campsite, just pre-filled with the old data, and obviously it will modify the firebase record in place instead of creating a new one. (02.01.03)
+    - A ‘generate QR code’ button (02.02.01)
+      - Pressing this will generate the QR code and pop up a modal with it, either just letting people screenshot it, or adding a download button that will save it to camera roll.
+    - A display of the currently booked days (if there are any)
+  - An ‘add campsite’ button somewhere, likely in the header
+  - → Add campsite screen (02.01.01)
+    - Inputs for name, location, description, maximum occupancy, map location, image, and tags (02.01.02)
+- Lotteries Tab
+  - A list of your active lotteries, with an update button next to each and a ‘create lottery’ button. Both of these functions will use the same next screen
+  - → Update/Create lottery & registration screen (02.04.01, 02.04.06)
+    - ONLY ON ADD, A picker to chose one or more of the user’s campsites (you cannot double-book ones, so it has to be only campsites that aren’t currently in another lottery). Once the campsites for a lottery are set, they cannot be changed. (02.04.02)
+    - This needs inputs to set the lottery start date and end date (02.04.03)
+    - And then inputs to set the available dates start date and end date for each campsite (the first available date must be after the end of the lottery, otherwise how would anyone book it) (02.04.04)
+    - An input for the number of lottery winners. (02.04.05)
+    - A ‘capacity for my lottery waitlist’ which is optional (COME BACK TO THIS) (02.04.07)
+    - A save button
+    - If there was no ongoing lottery beforehand, it’s easy, however if there already was an ongoing lottery, you’ll have to update the existing logic on like when the lottery ends and stuff. If they previous had 50 people on the waitlist and they changed the capacity to 20, it shouldn’t just boot the 30 over the end, but just going forward not allow any more than 20. 
+  - A list of lottery entrants and waitlist entrants (02.09.01)
+  - A ’send notification to lottery entrants’ button (02.10.01)
+  - → Send notification screen
+    - Will have a text input for what they want to say, then a submit and cancel button
+  - A display of the currently booked days, if there are any (02.06.01)
+  - Reservations tab
+    - A three-tab nav at the top of the screen, for ‘active’, ‘past’, and ‘cancelled’ (02.07.01, 02.07.02, 02.07.03)
+    - A list of reservations for the given category.
+    - For active ones, there should be a reject button. (02.08.01)
+    - For active ones, there should be a message button, that opens up a modal with a text input that has a submit and cancel button (02.12.01)
+  - Notifications tab
+    - A list of all notifications, sorted by most recent, with the notification body and the context (eg: who it was sent to) (02.10.02)
+
+ADMIN:
+
+Somewhere at the top, there should be a ‘mode’ button, that has the options ‘Entrant view’, ‘Campsite Owner view’ and ‘Admin view’, either of the first two will just swap the UI to displaying the appropriate UI. (03.11.01)
+- Campsites tab
+  - “Browse” so likely just an A-Z list with optional search/filter options. (03.04.01)
+  - Clicking on one will display it’s info
+  - → Admin Campsite Info Screen:
+    - Display the info
+    - Two buttons, 1 for “remove campsite” and 2 for “remove campsite owner” (03.01.01, 03.07.01)
+- Profiles tab
+  - An A-Z list and then search bar (03.05.01)
+  - Clicking on one will display all of it’s info, along with a delete button (can likely reuse some of the logic from the remove campsite owner button) (03.02.01)
+- Images tab
+  - A list of all images, sorted by most recent to least recent, displaying the image, and the campsite it’s attached to (images don’t have names so no search bar) (03.06.01)
+  - A ‘remove image’ button (03.03.01)
+- Notifications tab
+  - A list of all notifications, with their text content and the context of where it was sent (who from and to) (03.08.01)
+- Messages tab
+  - A list of all message, with the users it was between, and the message content. (03.12.01)
