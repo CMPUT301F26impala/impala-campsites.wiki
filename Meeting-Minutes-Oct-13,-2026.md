@@ -1,7 +1,7 @@
 Attendance:
 - [x] Minh
 - [x] Sam
-- [ ] Ben
+- [x] Ben
 - [ ] Hridey
 - [ ] Liam
 - [x] Logan
