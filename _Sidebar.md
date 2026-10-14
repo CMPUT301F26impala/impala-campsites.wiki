@@ -6,3 +6,4 @@
 
 ### Project Part 2 Docs
 * [[UI Planning|Part-2:-Planning-out-what-UI-elements-we-need]]
+* [[Nouns/Verbs]]
