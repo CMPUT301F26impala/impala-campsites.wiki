@@ -9,6 +9,8 @@ Attendance:
 Recap of work done so far on Project Part 2:
 - Minh: 
 - Sam:  
+  - User Stories 01.02.* to 01.03.* and 03.01.* to 03.03.*
+  - Nouns/verbs list
 - Ben: 
 - Hridey: 
 - Liam: 
