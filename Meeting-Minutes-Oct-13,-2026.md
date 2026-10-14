@@ -19,3 +19,8 @@ Recap of work done so far on Project Part 2:
   - Designed a logo for the app and set up basic figma scaffold for material components
 
 For this coming week to finish up Project Part 2:
+
+Registration period US 02.04.03 is for registration into the campsite after winning the lottery
+Waitlist is for people after the actual limit fills up, but TA will confirm with professor
+For date, do a range as long as there is overlap
+Notifications would ideally be some kind of push notifications
