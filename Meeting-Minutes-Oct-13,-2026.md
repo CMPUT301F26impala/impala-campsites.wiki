@@ -20,7 +20,9 @@ Recap of work done so far on Project Part 2:
 
 For this coming week to finish up Project Part 2:
 
-Registration period US 02.04.03 is for registration into the campsite after winning the lottery
-Waitlist is for people after the actual limit fills up, but TA will confirm with professor
-For date, do a range as long as there is overlap
-Notifications would ideally be some kind of push notifications
+1. Registration period US 02.04.03 is for registration into the campsite after winning the lottery
+2. Waitlist is for people after the actual limit fills up, but TA will confirm with professor
+3. For date, do a range as long as there is overlap
+4. Notifications would ideally be some kind of push notifications
+5. no one will inject test the app, no need to hash the IDs either, just make it work with an ID number
+6. for reservations: make one request for one day and refresh then another request for another day
