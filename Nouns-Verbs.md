@@ -1,6 +1,5 @@
-Here is your list formatted with a hyphen in front of each item:
+# NOUNS
 
-* NOUNS
 * *Campsite
 * *Campsite List
 * *Entrant
@@ -32,7 +31,9 @@ Here is your list formatted with a hyphen in front of each item:
 * Guidelines
 * *Logs (notifications)
 * *Logs (messages)
-* VERBS
+
+# VERBS
+
 * Scan (QR code)
 * Generate (QR)
 * Book (campsite)
