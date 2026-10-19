@@ -1,5 +1,7 @@
 # Mockups
 
+Images are full-res PNGs, but the previews shown below are smaller beacuse the real images are in the 10s of thousands of pixels across. Right click and save or open in a new tab to view the images at full-res.
+
 ## Entrant
 <img width="384" height="696" alt="entrant mockups" src="https://github.com/user-attachments/assets/056c75bf-2c56-4e3d-ad16-64e02c38dbdc" />
 
