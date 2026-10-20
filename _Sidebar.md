@@ -1,6 +1,7 @@
 * [[Home]]
 
 ### Project Part 2 Deliverables
+* [[Project Backlog]]
 * [[UI Mockups & Storyboards|]]
 * [[CRC Cards|]]
 
