@@ -7,7 +7,9 @@ Attendance:
 - [x] Logan
 
 Recap of work done so far on Project Part 2:
-- Minh: 
+- Minh:
+  - User Stories 02.01.* to 02.04.02, 03.04.01 to 03.06.01
+  - Risk and story points for 02.*.*
 - Sam:  
   - User Stories 01.02.* to 01.03.* and 03.01.* to 03.03.*
   - Nouns/verbs list
