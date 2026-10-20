@@ -15,7 +15,9 @@ Recap of work done so far on Project Part 2:
   - Nouns/verbs list
 - Ben: 
   - User Stories 03.07.01, 03.08.01, 03.11.01, 03.12.01
-- Hridey: 
+- Hridey:
+  - User Stories 02.01.01 to 02.04.01 (collaborated)
+  - User Stories 02.04.03 to 02.12.01
 - Liam: 
   - User Stories 01.04.\* to 01.05.\*
 - Logan: 
