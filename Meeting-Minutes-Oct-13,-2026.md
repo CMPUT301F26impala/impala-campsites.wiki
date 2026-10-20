@@ -15,6 +15,7 @@ Recap of work done so far on Project Part 2:
   - User Stories 03.07.01, 03.08.01, 03.11.01, 03.12.01
 - Hridey: 
 - Liam: 
+  - User Stories 01.04.\* to 01.05.\*
 - Logan: 
   - User Stories 01.01.\*, and 01.06.\* through 01.13.\*
   - Designed a logo for the app and set up basic figma scaffold for material components
