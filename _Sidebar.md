@@ -13,3 +13,6 @@
 ### Project Part 2 Working Files (Not Final)
 * [[UI Planning|Part-2:-Planning-out-what-UI-elements-we-need]]
 * [[Nouns/Verbs]]
+
+### Project Part 3 Working Files (Not Final)
+* [[Authentication Rundown]]
