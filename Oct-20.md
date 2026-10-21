@@ -1,11 +1,11 @@
 Attendance:
 
-*  Minh
-*  Sam
-*  Ben
-*  Hridey
-*  Liam
-*  Logan
+- [x]  Minh
+- [x]  Sam
+- [x]  Ben
+- [x]  Hridey
+- [x]  Liam
+- [x]  Logan
 
 Recap of work done so far on Project Part 2:
 
