@@ -6,6 +6,7 @@ Attendance:
 *  Hridey
 *  Liam
 *  Logan
+
 Recap of work done so far on Project Part 2:
 
 Minh:
