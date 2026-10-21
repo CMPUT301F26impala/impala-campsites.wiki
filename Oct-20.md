@@ -41,5 +41,5 @@ User Stories 01.01.*, and 01.06.* through 01.13.*
 
 Designed a logo for the app and set up basic figma scaffold for material components
 
-For this coming week: Starting first half, planning sprint
+For this coming week: Starting first half, planning sprint:
 
