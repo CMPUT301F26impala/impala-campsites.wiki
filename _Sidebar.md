@@ -16,3 +16,4 @@
 
 ### Project Part 3 Working Files (Not Final)
 * [[Authentication Rundown]]
+* [[Logan's MVC Ramblings]]
