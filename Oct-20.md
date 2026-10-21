@@ -7,39 +7,55 @@ Attendance:
 - [x]  Liam
 - [x]  Logan
 
-Recap of work done so far on Project Part 2:
+Meeting Notes:
+User as a class only takes the id and then links to other classes using id like EntreantClass AdminClass or OwnerCLass. They will have device ids (just a dummy example, need an id that cannot be changed). On first boot, check with 3 ids and combine the results to see which one exists. 
 
-Minh:
+If the first time you make an account your device id was setup as admin, you can be admin, campsite owner and entrant.
+If the first time you make an account your device id was setup as camp owner then you can be camp owner and entrant.
+If your first boot is entreant, then you can only ever be entreant
 
-User Stories 02.01.* to 02.04.02, 03.04.01 to 03.06.01
+Camp owner is not able to enter details of a new profile, but Entreant has to set up a whole profile when it first creates an account. That’s why they need to be split up. 
 
-Risk and story points for 02.*.*
+Profile button at top right lets you switch between different profiles.
 
-Sam:
+Liam was the devil’s advocate (x2)
 
-User Stories 01.02.* to 01.03.* and 03.01.* to 03.03.*
+Admin either deletes the profile (but we just hide it in the model, to prevent missing information issues with the lottery system)
+In banning we just take away their right of creating campsites, or editing them, and also delete all their campsites and lotteries
 
-Nouns/verbs list
+For controllers we make them classes, but there’s a very simple interface just to show that they are a controller, simply because their functionality is very nuanced and will be made on the fly.
 
-Ben:
+View has to be a class with a  render content method, the normal way is have a file which just has a big function with private functions like private function image display and the main function just calls this image display
 
-User Stories 03.07.01, 03.08.01, 03.11.01, 03.12.01
+Could also implement create a lottery screen if we are done early. 
 
-Hridey:
+Summary:
+Talked about structuring our data structures
+Plan for whos gonna do what
+Authentication not being a user story but its implementation
+Organizing our sprint
 
-User Stories 02.01.01 to 02.04.01 (collaborated)
-
-User Stories 02.04.03 to 02.12.01
-
-Liam:
-
-User Stories 01.04.* to 01.05.*
-
-Logan:
-
-User Stories 01.01.*, and 01.06.* through 01.13.*
-
-Designed a logo for the app and set up basic figma scaffold for material components
+Work Completed so far:
+Please refer to Project Part 2 deliverables
 
 For this coming week: Starting first half, planning sprint:
+
+Minh:
+Campsite Model
+
+Sam:
+Campsite Model
+
+Ben: 
+Campsite Details Screen
+
+Hridey:
+Create/Edit Campsite form
+
+Liam:
+Authentication
+
+Logan: 
+Browse Campsite Screen
+
 
