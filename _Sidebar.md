@@ -5,6 +5,9 @@
 * [[UI Mockups & Storyboards|]]
 * [[CRC Cards|]]
 
+### Project Part 3 Deliverables
+* [[Sprint 1]]
+
 ### Meeting Minutes
 * Oct 6: First Meeting, No Minutes
 * [[Oct 13|Meeting-Minutes-Oct-13,-2026]]
