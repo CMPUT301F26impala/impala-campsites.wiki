@@ -24,4 +24,9 @@ The various UI branches will start with a shim piece of code to flip between the
 
 ## Post-Sprint Reviews
 
-TBD: Sprint Not Over yet
+In order of them happening:
+- We merged Minh's `CampsideModel` PR, with setup of a local Firebase Emulator and the Campsite model class that talks to Firestore
+- We merged Sam's `CampsiteRepository` PR, with logic to fetch the Campsites from Firestore and various helpers for filtering
+- We merged Logan's Browse Campsite page UI, which was wired up to the Entrant home screen and had a functional implementation of searching & filtering Campsites.
+- We merged Hridey's Campsite Form screen, this screen covers both the Create Campsite flow and the Edit Campsite flow. Since we didn't have the Campsite Owner UI up yet it wasn't wired into the navigation stack, but functionally it was there.
+- We merged Liam's auth implementation. Containing Firebase Anonymous Auth to associate a device with a User ID, and early work on the User record itself. We had some issues because Liam independently set up a Firebase emulator, but we solved this conflict and now have one emulator that covers Auth and Firestore.
