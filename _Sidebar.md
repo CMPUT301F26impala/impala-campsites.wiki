@@ -6,8 +6,12 @@
 * [[CRC Cards|]]
 
 ### Project Part 3 Deliverables
-* [[Sprint 1]]
-* [[Sprint 2]]
+- Sprint Documents
+- * [[Sprint 1]]
+- * [[Sprint 2]]
+- [[Updated CRC Docs]]
+- [[Updated UI Storyboards and Mockups]]
+- [[UML OOP Documentation]]
 
 ### Meeting Minutes
 * Oct 6: First Meeting, No Minutes
