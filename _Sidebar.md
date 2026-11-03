@@ -7,6 +7,7 @@
 
 ### Project Part 3 Deliverables
 * [[Sprint 1]]
+* [[Sprint 2]]
 
 ### Meeting Minutes
 * Oct 6: First Meeting, No Minutes
