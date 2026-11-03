@@ -23,3 +23,7 @@ In order of them happening:
 - Logan created classes for EntrantProfile and CampsiteOwnerProfile, which were things that plugged in to Liam's User class and enabled the two different user types to see two different home pages and relevant content on every screen.
 - We merged Sam & Minh's ReservationModel and ReservationRepository, encompassing the data structures and backend for the Reservation part.
 - TO COME: Merging Hridey's Lottery work and Liam's Repository Work
+
+Additionally, thought it wasn't discussed in the original Sprint, Sam started the UML diagrams and got ~80% of the way through it before our meeting on Tuesday, Nov 3
+
+Our plan for the last few days of Project Part 3 is to use Nov 3 through 6 to review the Sprint 2 code, fix up bugs, and complete the final pieces of the deliverables like updating the CRC & Mockups
