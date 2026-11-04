@@ -9,6 +9,9 @@ Welcome to the impala-campsites wiki!
 
 Deliverables:
 - Pre-Sprint and Post-Sprint Reviews:
+- * [[Sprint 1]]
+- * [[Sprint 2]]
+- Code (Present in the Repository, our final commit for this checkpoint is SHA ______)
 - [[Updated CRC Docs]]
 - [[Updated UI Storyboards and Mockups]]
 - [[UML OOP Documentation]]
