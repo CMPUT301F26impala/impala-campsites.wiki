@@ -22,8 +22,14 @@ In order of them happening:
 - We merged Ben's Campsite Details page, which technically was from Sprint 1 but we held off on that original PR to just add in the Sprint 2 related stuff like the "Join Lottery" button on that page.
 - Logan created classes for EntrantProfile and CampsiteOwnerProfile, which were things that plugged in to Liam's User class and enabled the two different user types to see two different home pages and relevant content on every screen.
 - We merged Sam & Minh's ReservationModel and ReservationRepository, encompassing the data structures and backend for the Reservation part.
-- TO COME: Merging Hridey's Lottery work and Liam's Repository Work
+- In the meeting itself, we merged Hridey's Lottery Form page, which covered editing and creating Lotteries
+- In the meeting itself, we merged Liam's Reservations View page, which enabled viewing any existing or past reservations.
 
-Additionally, thought it wasn't discussed in the original Sprint, Sam started the UML diagrams and got ~80% of the way through it before our meeting on Tuesday, Nov 3
+The only things we didn't get to are the View Lotteries page, and the Book/Create Reservation page. Logan & Minh agreed to work on these over the next two days to be ready for Friday. And then the remaining project deliverables were dolled out to be completely between Tuesday night and Thursday night, in a little mini-sprint
+- Sam would create the UML documents
+- Liam would clean up the CRC to represent any new changes and also address TA feedback from the previous part
+- Hridey would clean up the UI Mockups & Storyboards to address TA feedback from the previous part
+- Ben would work on adding KDocs everywhere there wasn't
+- Logan & Minh would work on the final UI pages that we didn't get to during Sprint 2
 
-Our plan for the last few days of Project Part 3 is to use Nov 3 through 6 to review the Sprint 2 code, fix up bugs, and complete the final pieces of the deliverables like updating the CRC & Mockups
+In between all of this, we made a mutual agreement to try and work on adding more Tests when we had time.
