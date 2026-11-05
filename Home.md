@@ -15,3 +15,6 @@ Deliverables:
 - [[Updated CRC Docs]]
 - [[Updated UI Storyboards and Mockups]]
 - [[UML OOP Documentation]]
+
+Notes for Grader:
+- We chose to use "Squash and Merge" as the standard for our PRs, I (Logan) made this decision because I think it makes our main branch a lot more digestable, you can view the commit history as "feature additions" instead of each page or feature being 20 small commits as we were working on them. That being said, no branch has been deleted yet, so if you want to go view the original commits that made up each PR, you can view the PRs or the branches themselves.
