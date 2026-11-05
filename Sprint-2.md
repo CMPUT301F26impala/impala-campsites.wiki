@@ -14,6 +14,8 @@ We didn't explicitly outline which user stories or other things we would do, alt
 
 We made sub-group chats for each half, and continued working throughout the week while talking to eachother on parts where the two halves interacted.
 
+Together, this work would complete US 01.01.06, US 01.02.01, US 01.02.02, US 01.04.01, US 01.04.02, US 01.04.03, US 01.06.01, US 01.06.02, US 01.07.01, US 01.13.01, US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.06, US 02.04.07, US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03, US 02.08.01, US 02.09.01, and US 02.11.01
+, 
 ## Post-Sprint Reviews
 
 In order of them happening:
@@ -23,13 +25,15 @@ In order of them happening:
 - Logan created classes for EntrantProfile and CampsiteOwnerProfile, which were things that plugged in to Liam's User class and enabled the two different user types to see two different home pages and relevant content on every screen.
 - We merged Sam & Minh's ReservationModel and ReservationRepository, encompassing the data structures and backend for the Reservation part.
 - In the meeting itself, we merged Hridey's Lottery Form page, which covered editing and creating Lotteries
-- In the meeting itself, we merged Liam's Reservations View page, which enabled viewing any existing or past reservations.
+- In the meeting itself, we merged Liam's Reservations View page, which enabled an entrant to view any existing or past reservations.
 
-The only things we didn't get to are the View Lotteries page, and the Book/Create Reservation page. Logan & Minh agreed to work on these over the next two days to be ready for Friday. And then the remaining project deliverables were dolled out to be completely between Tuesday night and Thursday night, in a little mini-sprint
+The only things that didn't get done are the View Lotteries screen, the Book/Create Reservation page and the Campsite Owner's View Reservations page. Logan & Minh agreed to work on these over the next two days to be ready for Friday. And then the remaining project deliverables were dolled out to be completely between Tuesday night and Thursday night, in a little mini-sprint
 - Sam would create the UML documents
 - Liam would clean up the CRC to represent any new changes and also address TA feedback from the previous part
 - Hridey would clean up the UI Mockups & Storyboards to address TA feedback from the previous part
 - Ben would work on adding KDocs everywhere there wasn't
 - Logan & Minh would work on the final UI pages that we didn't get to during Sprint 2
+- - On Tuesday night right after the sprint, the View Lotteries page was merged because we realized that we had forgot to assign that work to someone, so Logan completed it.
+- - On Wednesday afternoon, Logan & Minh completed the Book/Create Reservation screen and got it merged, this completes US 01.04.01, US 01.04.02, and US 01.04.03
 
 In between all of this, we made a mutual agreement to try and work on adding more Tests when we had time.
