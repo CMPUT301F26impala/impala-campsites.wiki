@@ -15,7 +15,7 @@ We didn't explicitly outline which user stories or other things we would do, alt
 We made sub-group chats for each half, and continued working throughout the week while talking to eachother on parts where the two halves interacted.
 
 Together, this work would complete US 01.01.06, US 01.02.01, US 01.02.02, US 01.04.01, US 01.04.02, US 01.04.03, US 01.06.01, US 01.06.02, US 01.07.01, US 01.13.01, US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.06, US 02.04.07, US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03, US 02.08.01, US 02.09.01, and US 02.11.01
-, 
+
 ## Post-Sprint Reviews
 
 In order of them happening:
