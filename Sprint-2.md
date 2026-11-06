@@ -35,5 +35,6 @@ The only things that didn't get done are the View Lotteries screen, the Book/Cre
 - Logan & Minh would work on the final UI pages that we didn't get to during Sprint 2
 - - On Tuesday night right after the sprint, the View Lotteries page was merged because we realized that we had forgot to assign that work to someone, so Logan completed it.
 - - On Wednesday afternoon, Logan & Minh completed the Book/Create Reservation screen and got it merged, this completes US 01.04.01, US 01.04.02, and US 01.04.03
+- - On Thursday afternoon, Logan extended Liam's See Reservations screen to also work on Campsite Owners with the relevant actions for that. This finished up US 02.07.01, US 02.07.02, US 02.07.03, US 02.08.01
 
 In between all of this, we made a mutual agreement to try and work on adding more Tests when we had time.
