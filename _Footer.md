@@ -1,1 +1,1 @@
-<!-- why footer -->
+<img width="4001" height="2991" alt="Campala_UML drawio" src="https://github.com/user-attachments/assets/40957d97-fe13-45af-9a92-a158278cd380" /><!-- why footer -->
