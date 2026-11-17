@@ -1,1 +1,36 @@
-e
+Attendance:
+  
+ Minh  
+ Sam  
+ Ben  
+ Hridey  
+ Liam  
+ Logan  
+
+What we're doing this week
+
+Ben: QR Code
+Logan: Images, Auto draw lotteries
+Hridey: Admin UI
+Sam: Messaging (two sided)
+Liam: UI for messaging code
+Minh: Notifications
+
+Github actions is free for all. Not assigned to anyone for now.
+Consider the emoji reacts for the messages and the slide to reply thing (suggestion for WOW factor)
+
+Meeting Summary: 
+1. Clean up UML, TA will get back on making it separate
+2. Fill the peer review forms
+3. Think about the WOW factor 
+4. Part 4 demo will be all of us with the prof where everyone has to do atleast 1 thing and strict 5 minute limit. It includes setup time of the app demo.
+5. Don't go through every user story but talk about major user flows
+6. The prof and other students can ask questions
+7. Feedback sheet given by profs
+8. It’ll be live and include wow factor in it if doing it
+9. Have a backup in case all the laptop fails, so just have a screen recorded video
+10. Avoid video though, they might dock marks for that
+11. Deliverables are the same for part 4, just update
+12. For image uploads, we are considering logan's server idea. Source code for the dock container used should be necessary but the TA will confirm. 
+13. There's also a restriction on jetpack compose android studio etc. TA says try using bitmap since its easy peasy. ta will confirm if server is not possible. (Tuesday or Wednesday)
+14. Docs for meeting minutes are great (yay), and they're also very important so don't forget
