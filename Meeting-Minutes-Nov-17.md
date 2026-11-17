@@ -10,8 +10,8 @@ Attendance:
 What we're doing this week
 
 1. Ben: QR Code
-2. Logan: Images, Auto draw lotteries
-3. Hridey: Admin UI
+2. Logan: Images, Auto draw lotteries, Rating review merge fix (not clarified from TA yet)
+3. Hridey: Admin UI, Fix the list of lotteries a campsite owner can add to be not identified by id (campsite owner can add all campsites available in a lottery, regardless of who created it)
 4. Sam: Messaging (two sided)
 5. Liam: UI for messaging code
 6. Minh: Notifications
@@ -34,3 +34,4 @@ Meeting Summary:
 12. For image uploads, we are considering logan's server idea. Source code for the dock container used should be necessary but the TA will confirm. 
 13. There's also a restriction on jetpack compose android studio etc. TA says try using bitmap since its easy peasy. ta will confirm if server is not possible. (Tuesday or Wednesday)
 14. Docs for meeting minutes are great (yay), and they're also very important so don't forget
+15. Fix the rating and review together thing after clarification
