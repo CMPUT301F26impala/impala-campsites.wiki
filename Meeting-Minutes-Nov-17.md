@@ -9,15 +9,15 @@ Attendance:
 
 What we're doing this week
 
-Ben: QR Code
-Logan: Images, Auto draw lotteries
-Hridey: Admin UI
-Sam: Messaging (two sided)
-Liam: UI for messaging code
-Minh: Notifications
+1. Ben: QR Code
+2. Logan: Images, Auto draw lotteries
+3. Hridey: Admin UI
+4. Sam: Messaging (two sided)
+5. Liam: UI for messaging code
+6. Minh: Notifications
 
 Github actions is free for all. Not assigned to anyone for now.
-Consider the emoji reacts for the messages and the slide to reply thing (suggestion for WOW factor)
+Consider the emoji reacts for the messages and the slide/hold to reply thing (suggestion for WOW factor)
 
 Meeting Summary: 
 1. Clean up UML, TA will get back on making it separate
