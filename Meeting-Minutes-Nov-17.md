@@ -10,14 +10,18 @@ Attendance:
 What we're doing this week
 
 1. Ben: QR Code
-2. Logan: Images, Auto draw lotteries, Rating review merge fix (not clarified from TA yet)
-3. Hridey: Admin UI, Fix the list of lotteries a campsite owner can add to be not identified by id (campsite owner can add all campsites available in a lottery, regardless of who created it)
+2. Logan: Images, Auto draw lotteries
+3. Hridey: Admin UI
 4. Sam: Messaging (two sided)
 5. Liam: UI for messaging code
 6. Minh: Notifications
 
-Github actions is free for all. Not assigned to anyone for now.
-Consider the emoji reacts for the messages and the slide/hold to reply thing (suggestion for WOW factor)
+Other TODO:
+1. Github actions is free for all. Not assigned to anyone for now.
+2. Consider the emoji reacts for the messages and the slide/hold to reply thing (suggestion for WOW factor)
+3. Update storyboard for the new changes
+4. The review thing
+5. Fix the list of lotteries a campsite owner can add to be not identified by id (campsite owner can add all campsites available in a lottery, regardless of who created it)
 
 Meeting Summary: 
 1. Clean up UML, TA will get back on making it separate
