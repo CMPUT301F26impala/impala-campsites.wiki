@@ -22,6 +22,7 @@ Other TODO:
 3. Update storyboard for the new changes
 4. The review thing
 5. Fix the list of lotteries a campsite owner can add to be not identified by id (campsite owner can add all campsites available in a lottery, regardless of who created it)
+6. for KDOCs: private does not need to be specially kdocs, they can just be normal comments. For function parameters use @param, same for class use @param when its passed but use @property when the variable is created within the class (NOT for functions). 
 
 Meeting Summary: 
 1. Clean up UML, TA will get back on making it separate
