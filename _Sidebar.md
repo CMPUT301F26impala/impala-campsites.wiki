@@ -16,6 +16,10 @@
 ### Project Part 4 Deliverables
 - Sprint Documents
 - * [[Sprint 3|Sprint-3-(Project-Part-4's-First-Sprint)]]
+- [[Final CRC Docs]]
+- [[Final UI Storyboards and Mockups]]
+- [[Final UML OOP Documentation]]
+
 
 ### Meeting Minutes
 * Oct 6: First Meeting, No Minutes
