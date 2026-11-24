@@ -37,3 +37,5 @@ Things happened in approximately this order:
 - Sam merged the backend for the messaging system.
 - Ben merged the QR code generation code, and Ben & Logan together made the deep link handling code to scan QR codes.
 - Logan merged the Review page
+
+In the meeting on Nov 24th, at the end of the sprint. Hridey and Logan finished up and merged the profile admin screen, and Liam showed us he was very close to finishing the messages UI.
