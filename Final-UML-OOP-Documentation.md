@@ -1,2 +1,1 @@
-![alt](url)
-<img width="16384" height="11880" alt="CRC_4_FINAL drawio" src="https://github.com/user-attachments/assets/0794e500-ff2d-4ba5-a475-629864ef0209" />
+<img width="4332" height="5283" alt="Campala_UML drawio" src="https://github.com/user-attachments/assets/ad96f465-e928-4d96-b0a2-0bc0b4bbbfe7" />
