@@ -5,31 +5,31 @@ Images are full-res PNGs, but the previews shown below are smaller beacuse the r
 Completed By: Logan and Hridey
 
 ## Entrant
-<img width="384" alt="entrant mockups" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/EntrantScreensFinal.png" />
+<img width="384" alt="entrant mockups" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/UI_images/EntrantScreensFinal.png" />
 
 
 ## Campsite Owner
-<img width="598" alt="campsite owner mockups" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/CampsiteOwnerScreensFinal.png" />
+<img width="598" alt="campsite owner mockups" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/UI_images/CampsiteOwnerScreensFinal.png" />
 
 
 ## Admin
-<img width="354" alt="admin mockups" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/AdminScreensFinal.png" />
+<img width="354" alt="admin mockups" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/UI_images/AdminScreensFinal.png" />
 
 
 
 # Storyboards
 
 ## First App Entry
-<img width="390" alt="first app open storyboard" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/FirstAppOpenFinal.png" />
+<img width="390" alt="first app open storyboard" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/UI_images/FirstAppOpenFinal.png" />
 
 
 ## Entrant
-<img width="743" alt="entrant storyboard" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/EntrantStoryBoardFinal.png" />
+<img width="743" alt="entrant storyboard" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/UI_images/EntrantStoryBoardFinal.png" />
 
 
 ## Campsite Owner
-<img width="969" alt="campsite owner storyboards" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/CampsiteOwnerStoryBoardFinal.png" />
+<img width="969" alt="campsite owner storyboards" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/UI_images/CampsiteOwnerStoryBoardFinal.png" />
 
 
 ## Admin
-<img width="575" alt="admin storyboard" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/AdminStoryBoardFinal.png" />
+<img width="575" alt="admin storyboard" src="https://raw.githubusercontent.com/CMPUT301F26impala/impala-campsites/main/docs_final/UI_images/AdminStoryBoardFinal.png" />
