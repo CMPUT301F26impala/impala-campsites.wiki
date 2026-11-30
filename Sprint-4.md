@@ -33,3 +33,10 @@ Things happened in approximately this order:
 - Logan forked off Liam's branch, did the admin UI for messages, and that was merged in
 - Ben finished adding 2 new integration tests covering new flows in the app (joining a lottery, and testing some admin functionality) and these were merged
 - Hridey finished the notifications admin UI and it was merged.
+- Liam finished the CRC and it was placed in docs_final as well as the GitHub Wiki
+- Sam finished the UML and it was placed in docs_final as well as the GitHub Wiki
+- Hridey finished the new UI Storyboards & Mockups and it was placed in docs_final as well as the GitHub Wiki
+- Logan pushed a 'final fixes' PR with a few small bug fixes
+- Ben & Minh both went through and filled in the missing KDocs
+
+At this point, it was Monday morning, the project was due in 4 hours, and we were done!!!!
