@@ -28,7 +28,7 @@
 * [[Oct 20]]
 * [[Oct 27|Meeting-Minutes-Oct-27,-2026]]
 * [[Nov 17|Meeting-Minutes-Nov-17]]
-* [[Nov 24]]
+* [[Nov 24|Meeting-Minutes-Nov-24]]
 
 ### Project Part 2 Working Files (Not Final)
 * [[UI Planning|Part-2:-Planning-out-what-UI-elements-we-need]]
