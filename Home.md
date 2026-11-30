@@ -27,3 +27,6 @@ Notes for Grader:
 - [[Final CRC Docs]]
 - [[Final UI Storyboards and Mockups]]
 - [[Final UML OOP Documentation]]
+
+Notes for Grader:
+- If you need special demo data for grading purposes, let us know. We have gated admin features such that users need to be manually approved in firebase and so we'd have to do that with your user ID
